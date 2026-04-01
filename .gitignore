@@ -1,11 +1,12 @@
 node_modules/
 dist/
-.env
-.DS_Store
 coverage/
 *.log
+.DS_Store
+
 Client/node_modules/
 Client/dist/
 Client/.env
+
 Server/node_modules/
 Server/.env
