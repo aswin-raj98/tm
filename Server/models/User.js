@@ -22,11 +22,16 @@ const UserSchema = new mongoose.Schema(
       minlength: 6,
       select: false,
     },
+    role: {
+      type: String,
+      enum: ['teacher', 'student'],
+      default: 'student',
+    },
     preferences: {
       theme: {
         type: String,
-        enum: ['sunrise', 'ocean', 'forest'],
-        default: 'sunrise',
+        enum: ['light', 'dark', 'sunrise', 'ocean', 'forest'],
+        default: 'light',
       },
       defaultPriority: {
         type: String,

@@ -1,43 +1,15 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="64"
-  height="64"
-  viewBox="0 0 24 24"
-  fill="none"
->
-  <rect width="24" height="24" rx="6" fill="url(#task-manager-blue)" />
-  <path
-    d="M12 19.5V7"
-    stroke="#EFF6FF"
-    stroke-width="2"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
-  <path
-    d="m15.5 11.5 1.8 1.8 3.2-3.2"
-    stroke="#DBEAFE"
-    stroke-width="2"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
-  <path
-    d="M21 6V4.75A1.25 1.25 0 0 0 19.75 3.5H15.5A3.5 3.5 0 0 0 12 7a3.5 3.5 0 0 0-3.5-3.5H4.25A1.25 1.25 0 0 0 3 4.75V17a1 1 0 0 0 1 1h5a3 3 0 0 1 3 3 3 3 0 0 1 3-3h5a1 1 0 0 0 1-1v-1"
-    stroke="#F8FBFF"
-    stroke-width="2"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
   <defs>
-    <linearGradient
-      id="task-manager-blue"
-      x1="3"
-      y1="3"
-      x2="21"
-      y2="21"
-      gradientUnits="userSpaceOnUse"
-    >
-      <stop stop-color="#2563EB" />
-      <stop offset="1" stop-color="#0EA5E9" />
+    <linearGradient id="gold-card" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B88918"/>
+      <stop offset="1" stop-color="#F0C24B"/>
     </linearGradient>
   </defs>
+  <rect width="64" height="64" rx="18" fill="#FFF9EA"/>
+  <rect x="6" y="6" width="52" height="52" rx="16" fill="url(#gold-card)"/>
+  <path d="M18 20C18 17.7909 19.7909 16 22 16H42C44.2091 16 46 17.7909 46 20V44C46 46.2091 44.2091 48 42 48H22C19.7909 48 18 46.2091 18 44V20Z" fill="#FFF7E3"/>
+  <path d="M24 24H40" stroke="#A56F07" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M24 31H35" stroke="#C48B16" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M24 38H31" stroke="#C48B16" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M36 37L39.2 40.2L45 34.4" stroke="#A56F07" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

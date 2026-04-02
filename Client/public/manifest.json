@@ -3,8 +3,8 @@
   "short_name": "TaskManager",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#fffdf8",
-  "theme_color": "#ea580c",
+  "background_color": "#fffaf0",
+  "theme_color": "#b88918",
   "icons": [
     {
       "src": "/favicon.svg",

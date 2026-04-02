@@ -10,3 +10,5 @@ Client/.env
 
 Server/node_modules/
 Server/.env
+Server/uploads/*
+!Server/uploads/.gitkeep

@@ -3,6 +3,7 @@ import User from '../models/User.js';
 import { sendWelcomeEmail } from '../services/emailService.js';
 import logger from '../utils/logger.js';
 import {
+  normalizeThemePreference,
   validateAuthPayload,
   validatePreferencesPayload,
 } from '../utils/validation.js';
@@ -18,7 +19,11 @@ const buildAuthResponse = (user) => ({
     _id: user._id,
     name: user.name,
     email: user.email,
-    preferences: user.preferences,
+    role: user.role,
+    preferences: {
+      ...user.preferences,
+      theme: normalizeThemePreference(user.preferences?.theme),
+    },
   },
 });
 
@@ -41,6 +46,7 @@ export const registerUser = async (req, res, next) => {
       email,
       name: req.body.name.trim(),
       password: req.body.password,
+      role: req.body.role || 'student',
     });
 
     await sendWelcomeEmail({ email: user.email, name: user.name });
@@ -79,7 +85,11 @@ export const getCurrentUser = async (req, res) => {
       _id: req.user._id,
       name: req.user.name,
       email: req.user.email,
-      preferences: req.user.preferences,
+      role: req.user.role,
+      preferences: {
+        ...req.user.preferences,
+        theme: normalizeThemePreference(req.user.preferences?.theme),
+      },
     },
   });
 };
@@ -105,7 +115,11 @@ export const updatePreferences = async (req, res, next) => {
         _id: req.user._id,
         name: req.user.name,
         email: req.user.email,
-        preferences: req.user.preferences,
+        role: req.user.role,
+        preferences: {
+          ...req.user.preferences,
+          theme: normalizeThemePreference(req.user.preferences?.theme),
+        },
       },
     });
   } catch (error) {
